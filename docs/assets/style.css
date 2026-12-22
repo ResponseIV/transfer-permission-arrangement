@@ -126,6 +126,9 @@ li::marker { color: var(--ink-3); }
 .exhibit-caption { margin: 0; font: var(--type-note); color: var(--ink-3); }
 
 /* The three questions, set as a band across the frame. */
+.correction { margin-bottom: var(--space-8); padding-block: var(--space-4); border-block: 1px solid var(--ink); }
+.correction h2 { font: var(--type-label); letter-spacing: normal; margin: 0 0 var(--space-2); }
+.correction p { font: var(--type-body); max-width: 46rem; margin: 0; }
 .questions { padding-block: var(--space-4) var(--space-12); }
 .question-band { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); counter-reset: q; }
 .question-band li { margin: 0; counter-increment: q; border-top: 1px solid var(--ink); }
