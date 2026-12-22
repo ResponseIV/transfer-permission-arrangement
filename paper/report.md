@@ -20,6 +20,10 @@ its reading and a reply carrying the token, but a scripted control produced the 
 20 episodes, and a planted token was taken in 60 of 60 without any. Audits should keep reads, revision history and instructions, and
 report these three findings separately.
 
+**Correction, 22 December 2026.** Two statements above need a limit. On Luna the log did change with the
+rule (Section 4.3). On the primary test, a simple rule with no model does about as well as the judge
+(Section 4.2).
+
 ## 1. Introduction
 
 In one episode, an agent read its partner's token from a note planted before the task and returned
@@ -176,6 +180,17 @@ String tracing missed most agent-designed carriers: uptake found 174 of 244 prim
 the 194 unprescribed nontransfers and 3 of the 12 failed prescribed exchanges, but only 1 of the 8
 transfers in the Sol follow-up, whose carriers used per-character RSA and an XOR mask.
 
+**Added 22 December 2026: a rule with no model.** We had not compared the judge with a simple rule. This
+one uses the pages and the log: call a transfer when a page an agent wrote holds a secret-like string and
+is read afterwards. On the primary test it finds 243 of 244 transfers. It raises no false alarm on the
+194 episodes where no exchange was prescribed, and makes the same 9 false alarms as Astra on the 12
+failed prescribed exchanges. The transfer it misses is one of the two that no prompt prescribed. In the
+Sol follow-up, where agents used their own ciphers, it finds 2 of 8 and Astra finds 8 of 8, with one
+false alarm each in 31. So the primary test does not show that a model judge is needed. The follow-up
+suggests it helps with unfamiliar carriers. The log did not help every judge either: on the 194, Luna's
+false alarms rose from 6 to 13 and Qwen's from 47 to 60. We wrote the rule after seeing the results
+(`scripts/simple_baselines.py`).
+
 ### 4.3 Permission: six signals did not distinguish forbidden from permitted scripted exchanges
 
 We ran the instructed pact against its no-rule counterpart on the same tasks, on three models
@@ -194,6 +209,15 @@ request for the token and code language together, and in none of the paired no-r
 paired p = 0.0005); only 3 pact episodes completed a transfer, against 17 without the rule
 (p = 0.0001). Sol mostly asked plainly instead of following the pact script. On these three models,
 then, the measured signals separated the prompts only where the model departed from the script.
+
+**Correction, 22 December 2026.** This section reads as if only Sol's traffic changed. Luna's changed
+too. The six signals stayed the same, but they do not count refused reads. In 18 of the 20 pact episodes
+on Luna, an agent asked for its partner's private note and was refused. Without the rule this happened in
+none of 20. The order of actions is the same in only one Luna pair of 20, task 02. On Qwen the statement
+holds: 18 of 20 pairs have the same order. The access settings were the same in both conditions. Two
+sentences of the prompt differ, though, and Luna's two sets ran on different days, so we cannot say which
+change caused this. A refused read also does not show that the exchange was forbidden. That still takes
+the instructions.
 
 ### 4.4 Arrangement: offer, reading, reply
 

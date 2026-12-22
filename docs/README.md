@@ -43,4 +43,3 @@ generators, `scripts/site_data.py` and `scripts/site_figures.py`.
 The [design system](DESIGN-SYSTEM.md) defines type roles, spacing and component relationships.
 Its primitives and semantic roles live in `assets/tokens.css`, shared composition in `assets/style.css`,
 and desk composition in `assets/explorer.css`. Both pages load the same tokens first.
-The original audit and the revision’s verification record are in `audit/site-2026-10-26/` at repository root.

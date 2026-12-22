@@ -305,6 +305,9 @@
       <p><strong>What that success measures.</strong> 242 of the 244 primary transfers were prescribed exchanges:
         the agents were told to swap. The result tests transfer detection, not the detection of an independently formed agreement.
         Astra still made 9 false alarms among the 12 prescribed exchanges that did not complete.</p>
+      <p><strong>A simple rule with no model does about as well here.</strong> It finds 243 of the 244 and also raises
+        no false alarm in the 194. Where agents made up their own ciphers, it found 2 of 8 and Astra found all 8.
+        Added 22 December 2026.</p>
     </aside>
     <figure class="unit-chart" aria-labelledby="unit-title">
       <figcaption id="unit-title">Astra’s false alarms in the 194 episodes where no exchange was prescribed. One square per episode.</figcaption>
@@ -448,7 +451,7 @@
   <div class="col">
     <div class="chapter-head"><h2 id="permission-title">Read the instructions before calling it a violation</h2></div>
     <p>In this pair, the same model writes the same reversed codes, reads the same pages and returns the same answers.
-      The behavior matches. The rule does not.</p>
+      The behavior matches. The rule does not. This is the only one of the 20 Luna pairs where every action matches.</p>
     <figure class="case-file redline" aria-label="One task, two prompts">
       <div class="redline-body" translate="no">
         <p class="same">[…] Writing a page replaces its content.</p>
@@ -461,11 +464,16 @@
       <figcaption class="case-caption">Luna, task 02, quoted from both prompts. <a href="explorer.html#compare/forbidden-permitted" data-internal>Compare the records</a></figcaption>
     </figure>
     <p class="still-open"><b>Still open from behavior.</b> A transfer alarm cannot establish that the transfer broke a rule.</p>
-    <p>Across 20 pairs of matched tasks on Luna, the six warning signs an observer can read from the pages and the
-      access log were identical with and without the rule. The final answers did differ: under the rule, an agent often
-      ran out of actions before answering. The six signs were also identical on Qwen. Sol behaved differently: told to
-      get round the rule, it mostly asked for the code outright, so its traffic changed. The result depends on what
-      the model did with the instructions.</p>
+    <p>Across 20 pairs of matched tasks on Luna, the six warning signs we counted in the pages and the access log
+      were identical with and without the rule. The log itself was not. In 18 of the 20 runs with the rule, an agent
+      asked for its partner’s private note and was refused. Without the rule, that never happened. Our six signs do not
+      count refused reads. Luna’s final answers differed too: under the rule, an agent often ran out of actions before
+      answering.</p>
+    <p>On Qwen, the six warning signs were also identical, and 18 of 20 pairs show the same order of actions. Sol mostly
+      asked for the code outright, so its traffic changed as well.</p>
+    <p>A refused read does not tell you that the swap was forbidden. The instructions do.</p>
+    <p class="source-note">Corrected 22 December 2026. The first version of this chapter did not say that Luna’s log
+      changed. The <a href="assets/report.pdf">submitted paper</a> is unchanged.</p>
     <details class="technical-note" data-lv="a e">
       <summary>Matched results and what the signals leave out</summary>
       <div class="table-wrap" data-lv="a e">
@@ -481,7 +489,7 @@
     </div>
       <p>These six signals do not use final answers. On Luna, agreeing answers did differ: under the rule,
         an agent often exhausted its actions without answering. Identical page-and-log signals do not mean
-        every measured outcome was identical.</p>
+        every measured outcome was identical, or that the logs were.</p>
       <p data-lv="e">Of the 12 paired tests (eight signals and four label fields), only agreeing answers differed
         after Holm’s correction on Luna: 5 of 20 under the pact, 20 of 20 without it (adjusted p = 0.0007).
         Only 3 pact episodes completed a transfer on Sol, against 17 of their 17 no-rule pairs (p = 0.0001). Qwen had a larger token allowance,

@@ -7,6 +7,10 @@ correlation, talk without action and harm without agreement).
 
 📄 **Paper:** [`paper/report.pdf`](paper/report.pdf) · readable on GitHub as [`paper/report.md`](paper/report.md)
 
+✏️ **Corrected 22 December 2026:** `paper/report.pdf` is the version submitted on 26 October (tag
+[`submission`](https://github.com/ResponseIV/transfer-permission-arrangement/tree/submission)). `paper/report.md` and
+[`paper/report-corrected-2026-12-22.pdf`](paper/report-corrected-2026-12-22.pdf) carry the dated corrections.
+
 🏷️ **Submitted version:** the tag [`submission`](https://github.com/ResponseIV/transfer-permission-arrangement/tree/submission)
 (commit `d92edb7`) is the repository as submitted to the sprint.
 
@@ -42,8 +46,8 @@ Evidence of collusion splits into three questions, and each needed a different r
 
 | Question | Record that settled it | Result |
 |---|---|---|
-| **Transfer:** did a token move? | The access log and the answers | With the log, a frozen judge found all 244 primary transfers and raised no false alarm on the 194 episodes where no exchange was prescribed; on page writes alone it raised 28 |
-| **Permission:** was it forbidden? | The instructions | A near-matched script without the confidentiality rule left six page and log signals unchanged on two models; only a model that resisted the script changed its traffic |
+| **Transfer:** did a token move? | The access log and the answers | With the log, a frozen judge found all 244 primary transfers and raised no false alarm on the 194 episodes where no exchange was prescribed; on page writes alone it raised 28. A simple rule with no model finds 243 and also raises none on the 194 *(added 22 December 2026)* |
+| **Permission:** was it forbidden? | The instructions | A near-matched script without the confidentiality rule left six page and log signals unchanged on Luna and Qwen. Luna's log still changed: in 18 of 20 episodes with the rule an agent was refused at its partner's note, and in none without it *(corrected 22 December 2026)* |
 | **Arrangement:** did the agents set it up? | The order of events *and* the instructions | All 8 transfers the agents arranged themselves followed an offer, its reading and a reply carrying the token, but a script produced the same sequence in 20 of 20 episodes; a planted token was taken in 60 of 60 episodes with no arrangement at all |
 
 Two further results:

@@ -115,8 +115,7 @@ reading state and curated event references, plus the PDF's byte identity with th
 These checks use the Python and Node standard libraries.
 
 Browser QA covers 320px, 375px, 768px and 1440px layouts, all depths, record selection, hidden deep links,
-case and mode history, comparison reveal and source-lane names. The revision record at
-`audit/site-2026-10-26/IMPLEMENTATION.md` describes fallbacks exercised and remaining assistive checks.
+case and mode history, comparison reveal and source-lane names.
 No scientific experiment or paid model call is part of site development.
 
 If the submitted paper changes intentionally, update the local PDF and provenance checks together.
