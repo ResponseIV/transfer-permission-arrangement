@@ -7,9 +7,21 @@ correlation, talk without action and harm without agreement).
 
 📄 **Paper:** [`paper/report.pdf`](paper/report.pdf) · readable on GitHub as [`paper/report.md`](paper/report.md)
 
-✏️ **Corrected 22 December 2026:** `paper/report.pdf` is the version submitted on 26 October (tag
-[`submission`](https://github.com/ResponseIV/transfer-permission-arrangement/tree/submission)). `paper/report.md` and
-[`paper/report-corrected-2026-12-22.pdf`](paper/report-corrected-2026-12-22.pdf) carry the dated corrections.
+> [!IMPORTANT]
+> **Correction, 22 December 2026.** I made this study during a three-day sprint in October and published it fast.
+> When the raw logs were checked again, two statements turned out too strong:
+>
+> 1. **Permission.** The first version reads as if one model's log looked the same with and without the rule. It did
+>    not. On Luna, an agent was refused at its partner's private note in 18 of 20 runs with the rule, and in none
+>    without it.
+> 2. **Transfer.** My AI judge found 244 of 244 transfers. A simple rule with no model finds 243. The judge earned its
+>    place only where agents made up their own ciphers: 8 of 8, against 2 of 8 for the rule.
+>
+> It is early work and needs more: 242 of those 244 transfers were ordered by the prompt, everything runs on one
+> small task, and the scripted comparison should be repeated with the rule left in. The version submitted on 26 October
+> is unchanged: `paper/report.pdf`, tag
+> [`submission`](https://github.com/ResponseIV/transfer-permission-arrangement/tree/submission). The corrected text is
+> [`paper/report.md`](paper/report.md) and [this PDF](paper/report-corrected-2026-12-22.pdf).
 
 ---
 
