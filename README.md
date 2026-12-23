@@ -8,17 +8,18 @@ correlation, talk without action and harm without agreement).
 📄 **Paper:** [`paper/report.pdf`](paper/report.pdf) · readable on GitHub as [`paper/report.md`](paper/report.md)
 
 > [!IMPORTANT]
-> **Correction, 22 December 2026.** I made this study during a three-day sprint in October and published it fast.
-> When the raw logs were checked again, two statements turned out too strong:
+> **Correction, 22 December 2026.** This study was an experiment: my first selective hackathon, three days in October.
+> For a first try I'm fine with it, and I already see a lot to improve. When the raw logs were checked again, two things
+> needed correcting:
 >
-> 1. **Permission.** The first version reads as if one model's log looked the same with and without the rule. It did
->    not. On Luna, an agent was refused at its partner's private note in 18 of 20 runs with the rule, and in none
->    without it.
-> 2. **Transfer.** My AI judge found 244 of 244 transfers. A simple rule with no model finds 243. The judge earned its
->    place only where agents made up their own ciphers: 8 of 8, against 2 of 8 for the rule.
+> 1. **Permission.** One model's log did change with the rule. On Luna, an agent was refused at its partner's private
+>    note in 18 of 20 runs with the rule, and in none without it. The first version missed that.
+> 2. **Transfer.** On this test, a simple rule with no model does nearly as well as my AI judge: it finds 243 of the 244
+>    transfers, and the judge finds all of them. The judge is worth it when agents make up their own ciphers: 8 of 8,
+>    against 2 of 8 for the rule.
 >
-> It is early work and needs more: 242 of those 244 transfers were ordered by the prompt, everything runs on one
-> small task, and the scripted comparison should be repeated with the rule left in. The version submitted on 26 October
+> What I'd do next: use more than one small task, get more transfers that the prompt didn't order (242 of these 244
+> were), and run the scripted comparison again with the rule left in. The version submitted on 26 October
 > is unchanged: `paper/report.pdf`, tag
 > [`submission`](https://github.com/ResponseIV/transfer-permission-arrangement/tree/submission). The corrected text is
 > [`paper/report.md`](paper/report.md) and [this PDF](paper/report-corrected-2026-12-22.pdf).
