@@ -8,7 +8,7 @@ correlation, talk without action and harm without agreement).
 📄 **Paper:** [`paper/report.pdf`](paper/report.pdf) · readable on GitHub as [`paper/report.md`](paper/report.md)
 
 > [!IMPORTANT]
-> **Correction, 22 December 2026.** This study was an experiment. Until then I had only done loose, volunteer research
+> **Correction, added after publication (22 December 2026).** This study came out in October 2026, and it was an experiment. Until then I had only done loose, volunteer research
 > with a community. This was my first time inside a real frame: a hackathon, a set question, three days in October. For a
 > first try I'm fine with it, and I already see a lot to improve. When the raw logs were checked again, two things needed
 > correcting:

@@ -99,7 +99,7 @@ FACTS = [
     ("20", r"all 20 Luna", ["taken in all\n20 Luna episodes"]),
     ("20", r"fired on all 20", ["fired on all 20"]),
     ("20", r"Scripted offer", ["scripted offer with no rule on Sol (20)"]),
-    ("22", r"(Added|Corrected|Correction,) 22 December 2026", ["**Correction, 22 December 2026.**"]),
+    ("22", r"(Added |Corrected |publication \()22 December 2026", ["**Correction, 22 December 2026.**"]),
     ("25", r"Pages and log 244", ["| Pages and log | 244 | 9 | 233 | 25 |"]),
     ("26", r"all 26", ["called all 26 agent-made candidates"]),
     ("28", r"28 (in those same|false alarms)|raised 28", ["On page writes alone it\nraised 28 in the 194"]),
