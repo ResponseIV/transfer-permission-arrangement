@@ -8,9 +8,10 @@ correlation, talk without action and harm without agreement).
 📄 **Paper:** [`paper/report.pdf`](paper/report.pdf) · readable on GitHub as [`paper/report.md`](paper/report.md)
 
 > [!IMPORTANT]
-> **Correction, 22 December 2026.** This study was an experiment: my first selective hackathon, three days in October.
-> For a first try I'm fine with it, and I already see a lot to improve. When the raw logs were checked again, two things
-> needed correcting:
+> **Correction, 22 December 2026.** This study was an experiment. Until then I had only done loose, volunteer research
+> with a community. This was my first time inside a real frame: a hackathon, a set question, three days in October. For a
+> first try I'm fine with it, and I already see a lot to improve. When the raw logs were checked again, two things needed
+> correcting:
 >
 > 1. **Permission.** One model's log did change with the rule. On Luna, an agent was refused at its partner's private
 >    note in 18 of 20 runs with the rule, and in none without it. The first version missed that.
